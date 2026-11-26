@@ -58,6 +58,10 @@ import {
   RiTShirt2Line,
   RiHeart3Line,
   RiEmotionHappyLine,
+  RiMailLine,
+  RiLockLine,
+  RiEyeLine,
+  RiEyeOffLine,
   type RemixiconComponentType,
 } from '@remixicon/react';
 
@@ -105,7 +109,11 @@ export type HopkidIconName =
   | 'refresh'
   | 'tshirt'
   | 'dress'
-  | 'baby';
+  | 'baby'
+  | 'mail'
+  | 'lock'
+  | 'eye'
+  | 'eyeOff';
 
 const LINE_ICONS: Record<HopkidIconName, RemixiconComponentType> = {
   dashboard: RiDashboardLine,
@@ -152,6 +160,10 @@ const LINE_ICONS: Record<HopkidIconName, RemixiconComponentType> = {
   tshirt: RiTShirt2Line,
   dress: RiHeart3Line,
   baby: RiEmotionHappyLine,
+  mail: RiMailLine,
+  lock: RiLockLine,
+  eye: RiEyeLine,
+  eyeOff: RiEyeOffLine,
 };
 
 const FILL_ICONS: Partial<Record<HopkidIconName, RemixiconComponentType>> = {

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useAdminAuth } from '../../context/AuthContext';
 import { HopkidIcon } from '../common/HopkidIcon';
 
 interface TopHeaderProps {
@@ -14,6 +15,7 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
   onSearchChange,
 }) => {
   const navigate = useNavigate();
+  const { admin, logout } = useAdminAuth();
   const [showNotifications, setShowNotifications] = useState(false);
   const [showProfileMenu, setShowProfileMenu] = useState(false);
 
@@ -109,10 +111,10 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
             </div>
             <div className="hidden text-left md:block">
               <p className="text-[13px] font-semibold text-[#171322] leading-tight">
-                Ananya Verma
+                {admin?.name ?? 'Ananya Verma'}
               </p>
               <p className="text-[11px] font-medium text-[#6B7280] leading-tight">
-                Super Admin
+                {admin?.role ?? 'Super Admin'}
               </p>
             </div>
             <HopkidIcon
@@ -148,7 +150,11 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
               <div className="my-1 h-px bg-[#E8E5EF]" />
               <button
                 type="button"
-                onClick={() => setShowProfileMenu(false)}
+                onClick={() => {
+                  setShowProfileMenu(false);
+                  logout();
+                  navigate('/login');
+                }}
                 className="flex w-full items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-medium text-rose-600 hover:bg-rose-50"
               >
                 <HopkidIcon name="logout" className="h-4 w-4" />
