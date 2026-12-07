@@ -34,6 +34,12 @@ const NAV_ITEMS: NavItem[] = [
   { id: 'inventory', label: 'Inventory', iconName: 'inventory', to: '/inventory' },
   { id: 'customers', label: 'Customers', iconName: 'customers', to: '/customers' },
   {
+    id: 'delivery-partners',
+    label: 'Delivery Partners',
+    iconName: 'orders',
+    to: '/delivery-partners',
+  },
+  {
     id: 'marketing',
     label: 'Marketing',
     iconName: 'marketing',

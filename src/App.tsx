@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AdminLayout } from './components/layout/AdminLayout';
 import { AdminAuthProvider, useAdminAuth } from './context/AuthContext';
 import { DashboardPage } from './pages/DashboardPage';
+import { DeliveryPartnersPage } from './pages/DeliveryPartnersPage';
 import { LoginPage } from './pages/LoginPage';
 import { SectionPage } from './pages/SectionPage';
 
@@ -101,6 +102,10 @@ export function App() {
                   description="View customer profiles, order history, and loyalty segments."
                 />
               }
+            />
+            <Route
+              path="/delivery-partners"
+              element={<DeliveryPartnersPage />}
             />
             <Route
               path="/marketing/campaigns"
