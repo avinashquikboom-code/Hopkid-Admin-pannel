@@ -12,7 +12,7 @@ export const AdminLayout: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');
 
   return (
-    <div className="flex min-h-screen bg-[#F8F8FC] text-[#171322]">
+    <div className="flex min-h-screen bg-[#F7F7F7] text-[#242424]">
       <Sidebar
         mobileOpen={mobileOpen}
         onCloseMobile={() => setMobileOpen(false)}

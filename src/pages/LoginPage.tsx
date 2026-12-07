@@ -32,25 +32,25 @@ export const LoginPage: React.FC = () => {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#F8F8FC] p-4 sm:p-6">
-      <div className="grid w-full max-w-4xl overflow-hidden rounded-3xl border border-[#E8E5EF] bg-white shadow-xl lg:grid-cols-12">
+    <div className="flex min-h-screen items-center justify-center bg-[#F7F7F7] p-4 sm:p-6">
+      <div className="grid w-full max-w-4xl overflow-hidden rounded-3xl border border-[#EBEBEB] bg-white shadow-xl lg:grid-cols-12">
         {/* Left Brand Panel */}
         <div
           className="flex flex-col justify-between p-8 text-white lg:col-span-5"
           style={{
-            background: 'linear-gradient(180deg, #6A0DAD 0%, #4B087E 100%)',
+            background: 'linear-gradient(180deg, #3BA38B 0%, #057A70 100%)',
           }}
         >
           <div>
             <div className="flex items-center gap-3">
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/15 ring-1 ring-white/25">
-                <HopkidIcon name="crown" active className="h-6 w-6 text-[#FDE047]" />
+                <HopkidIcon name="crown" active className="h-6 w-6 text-[#FABF14]" />
               </div>
               <div>
                 <span className="text-2xl font-extrabold tracking-tight">
-                  Hop<span className="text-[#FDE047]">kid</span>
+                  Hop<span className="text-[#FABF14]">kid</span>
                 </span>
-                <p className="text-[11px] font-semibold uppercase tracking-widest text-purple-200">
+                <p className="text-[11px] font-semibold uppercase tracking-widest text-emerald-100">
                   Admin Console
                 </p>
               </div>
@@ -59,7 +59,7 @@ export const LoginPage: React.FC = () => {
             <h1 className="mt-8 text-2xl font-extrabold leading-snug sm:text-3xl">
               Every Moment is a Celebration
             </h1>
-            <p className="mt-2 text-sm text-purple-100/90 leading-relaxed">
+            <p className="mt-2 text-sm text-emerald-50/90 leading-relaxed">
               Manage Hopkid orders, kids fashion inventory, banners, coupons, and store analytics from one dashboard.
             </p>
           </div>
@@ -76,14 +76,14 @@ export const LoginPage: React.FC = () => {
         {/* Right Login Form */}
         <div className="flex flex-col justify-center p-7 sm:p-10 lg:col-span-7">
           <div className="mb-6">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F4EAFE] px-3 py-1 text-xs font-bold text-[#6A0DAD]">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EBF7F4] px-3 py-1 text-xs font-bold text-[#3BA38B]">
               <HopkidIcon name="sparkles" className="h-3.5 w-3.5" />
               Super Admin Access
             </span>
-            <h2 className="mt-3 text-2xl font-extrabold text-[#171322]">
+            <h2 className="mt-3 text-2xl font-extrabold text-[#242424]">
               Welcome Back
             </h2>
-            <p className="mt-1 text-sm text-[#6B7280]">
+            <p className="mt-1 text-sm text-[#545454]">
               Sign in with your Hopkid admin credentials.
             </p>
           </div>
@@ -97,13 +97,13 @@ export const LoginPage: React.FC = () => {
 
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <label className="mb-1.5 block text-xs font-bold text-[#171322]">
+              <label className="mb-1.5 block text-xs font-bold text-[#242424]">
                 Admin Email
               </label>
               <div className="relative">
                 <HopkidIcon
                   name="mail"
-                  className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#6B7280]"
+                  className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#545454]"
                 />
                 <input
                   type="email"
@@ -111,19 +111,19 @@ export const LoginPage: React.FC = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="admin@hopkid.in"
-                  className="h-11 w-full rounded-xl border border-[#E8E5EF] bg-[#F8F8FC] pr-4 pl-10 text-sm font-semibold text-[#171322] focus:border-[#6A0DAD] focus:bg-white focus:outline-none"
+                  className="h-11 w-full rounded-xl border border-[#EBEBEB] bg-[#F7F7F7] pr-4 pl-10 text-sm font-semibold text-[#242424] focus:border-[#3BA38B] focus:bg-white focus:outline-none"
                 />
               </div>
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-bold text-[#171322]">
+              <label className="mb-1.5 block text-xs font-bold text-[#242424]">
                 Password
               </label>
               <div className="relative">
                 <HopkidIcon
                   name="lock"
-                  className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#6B7280]"
+                  className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#545454]"
                 />
                 <input
                   type={showPassword ? 'text' : 'password'}
@@ -131,13 +131,13 @@ export const LoginPage: React.FC = () => {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Enter password"
-                  className="h-11 w-full rounded-xl border border-[#E8E5EF] bg-[#F8F8FC] pr-11 pl-10 text-sm font-semibold text-[#171322] focus:border-[#6A0DAD] focus:bg-white focus:outline-none"
+                  className="h-11 w-full rounded-xl border border-[#EBEBEB] bg-[#F7F7F7] pr-11 pl-10 text-sm font-semibold text-[#242424] focus:border-[#3BA38B] focus:bg-white focus:outline-none"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword((p) => !p)}
                   aria-label={showPassword ? 'Hide password' : 'Show password'}
-                  className="absolute top-1/2 right-3 -translate-y-1/2 text-[#6B7280] hover:text-[#6A0DAD]"
+                  className="absolute top-1/2 right-3 -translate-y-1/2 text-[#545454] hover:text-[#3BA38B]"
                 >
                   <HopkidIcon
                     name={showPassword ? 'eyeOff' : 'eye'}
@@ -148,12 +148,12 @@ export const LoginPage: React.FC = () => {
             </div>
 
             <div className="flex items-center justify-between text-xs">
-              <label className="flex items-center gap-2 font-semibold text-[#6B7280]">
+              <label className="flex items-center gap-2 font-semibold text-[#545454]">
                 <input
                   type="checkbox"
                   checked={rememberMe}
                   onChange={(e) => setRememberMe(e.target.checked)}
-                  className="accent-[#6A0DAD]"
+                  className="accent-[#3BA38B]"
                 />
                 Remember me
               </label>
@@ -162,7 +162,7 @@ export const LoginPage: React.FC = () => {
                 onClick={() =>
                   setError('Password reset instructions can be requested from Super Admin.')
                 }
-                className="font-bold text-[#6A0DAD] hover:underline"
+                className="font-bold text-[#3BA38B] hover:underline"
               >
                 Forgot Password?
               </button>
@@ -171,7 +171,7 @@ export const LoginPage: React.FC = () => {
             <button
               type="submit"
               disabled={loading}
-              className="mt-2 flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#6A0DAD] to-[#4B087E] text-sm font-bold text-white shadow-md transition-opacity hover:opacity-95 disabled:opacity-60"
+              className="mt-2 flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#3BA38B] to-[#057A70] text-sm font-bold text-white shadow-md transition-opacity hover:opacity-95 disabled:opacity-60"
             >
               {loading ? 'Signing in...' : 'Sign In to Dashboard'}
               <HopkidIcon name="arrowRight" className="h-4 w-4" />

@@ -20,27 +20,27 @@ const CARD_STYLES: Record<
   }
 > = {
   sales: {
-    bg: 'bg-gradient-to-br from-[#F4EAFE] via-[#F6E9FC] to-[#FCE7F3]',
+    bg: 'bg-gradient-to-br from-[#EBF7F4] via-[#F3FAF8] to-[#FFE4D4]',
     iconBg: 'bg-white',
-    iconColor: 'text-[#6A0DAD]',
-    stroke: '#6A0DAD',
-    fill: '#8B35D1',
+    iconColor: 'text-[#3BA38B]',
+    stroke: '#3BA38B',
+    fill: '#3AA08B',
     iconName: 'cart',
   },
   orders: {
-    bg: 'bg-[#FCE7F3]',
+    bg: 'bg-[#FFE4D4]',
     iconBg: 'bg-white',
-    iconColor: 'text-[#DB2777]',
-    stroke: '#DB2777',
-    fill: '#F472B6',
+    iconColor: 'text-[#A7144C]',
+    stroke: '#A7144C',
+    fill: '#A7144C',
     iconName: 'bag',
   },
   customers: {
-    bg: 'bg-[#F0E5FC]',
+    bg: 'bg-[#D7EFE9]',
     iconBg: 'bg-white',
-    iconColor: 'text-[#7C3AED]',
-    stroke: '#7C3AED',
-    fill: '#A78BFA',
+    iconColor: 'text-[#057A70]',
+    stroke: '#057A70',
+    fill: '#3BA38B',
     iconName: 'customers',
   },
   products: {
@@ -60,7 +60,7 @@ export const KpiCards: React.FC<KpiCardsProps> = ({ kpis, loading }) => {
         {[1, 2, 3, 4].map((idx) => (
           <div
             key={idx}
-            className="h-[138px] animate-pulse rounded-2xl border border-[#E8E5EF] bg-white p-5"
+            className="h-[138px] animate-pulse rounded-2xl border border-[#EBEBEB] bg-white p-5"
           />
         ))}
       </div>
@@ -76,12 +76,12 @@ export const KpiCards: React.FC<KpiCardsProps> = ({ kpis, loading }) => {
         return (
           <div
             key={kpi.id}
-            className={`group relative overflow-hidden rounded-2xl border border-[#E8E5EF]/80 p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md ${style.bg}`}
+            className={`group relative overflow-hidden rounded-2xl border border-[#EBEBEB]/80 p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md ${style.bg}`}
           >
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-[13px] font-semibold text-[#6B7280]">{kpi.label}</p>
-                <p className="mt-1.5 text-[24px] font-extrabold tracking-tight text-[#171322]">
+                <p className="text-[13px] font-semibold text-[#545454]">{kpi.label}</p>
+                <p className="mt-1.5 text-[24px] font-extrabold tracking-tight text-[#242424]">
                   {kpi.value}
                 </p>
               </div>
@@ -101,7 +101,7 @@ export const KpiCards: React.FC<KpiCardsProps> = ({ kpis, loading }) => {
                   <HopkidIcon name="trendingUp" className="h-3 w-3" />
                   {kpi.growth}
                 </span>
-                <span className="text-[11.5px] font-medium text-[#6B7280]">
+                <span className="text-[11.5px] font-medium text-[#545454]">
                   {kpi.subtitle}
                 </span>
               </div>

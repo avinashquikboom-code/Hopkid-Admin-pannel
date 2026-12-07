@@ -14,18 +14,18 @@ export const OrderStatusCard: React.FC<OrderStatusCardProps> = ({
   loading,
 }) => {
   return (
-    <section className="rounded-2xl border border-[#E8E5EF] bg-white p-5 shadow-sm">
+    <section className="rounded-2xl border border-[#EBEBEB] bg-white p-5 shadow-sm">
       <div className="flex items-center justify-between">
-        <h2 className="text-[17px] font-bold text-[#171322]">Order Status</h2>
-        <span className="rounded-full bg-[#F4EAFE] px-2.5 py-0.5 text-[11px] font-semibold text-[#6A0DAD]">
+        <h2 className="text-[17px] font-bold text-[#242424]">Order Status</h2>
+        <span className="rounded-full bg-[#EBF7F4] px-2.5 py-0.5 text-[11px] font-semibold text-[#3BA38B]">
           Live Breakdown
         </span>
       </div>
 
       {loading ? (
-        <div className="mt-4 h-[200px] animate-pulse rounded-xl bg-[#F8F8FC]" />
+        <div className="mt-4 h-[200px] animate-pulse rounded-xl bg-[#F7F7F7]" />
       ) : statuses.length === 0 ? (
-        <div className="mt-4 flex h-[200px] items-center justify-center rounded-xl bg-[#F8F8FC] text-sm text-[#6B7280]">
+        <div className="mt-4 flex h-[200px] items-center justify-center rounded-xl bg-[#F7F7F7] text-sm text-[#545454]">
           No order status data available.
         </div>
       ) : (
@@ -52,7 +52,7 @@ export const OrderStatusCard: React.FC<OrderStatusCardProps> = ({
                 <Tooltip
                   contentStyle={{
                     backgroundColor: '#FFFFFF',
-                    borderColor: '#E8E5EF',
+                    borderColor: '#EBEBEB',
                     borderRadius: '12px',
                     boxShadow: '0 8px 20px -4px rgba(23, 19, 34, 0.12)',
                     fontSize: '12px',
@@ -67,10 +67,10 @@ export const OrderStatusCard: React.FC<OrderStatusCardProps> = ({
 
             {/* Center Label */}
             <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center">
-              <span className="text-xl font-extrabold text-[#171322]">
+              <span className="text-xl font-extrabold text-[#242424]">
                 {totalOrders.toLocaleString('en-IN')}
               </span>
-              <span className="text-[11px] font-semibold text-[#6B7280]">
+              <span className="text-[11px] font-semibold text-[#545454]">
                 Total Orders
               </span>
             </div>
@@ -88,15 +88,15 @@ export const OrderStatusCard: React.FC<OrderStatusCardProps> = ({
                     className="h-2.5 w-2.5 shrink-0 rounded-full"
                     style={{ backgroundColor: item.color }}
                   />
-                  <span className="truncate font-semibold text-[#171322]">
+                  <span className="truncate font-semibold text-[#242424]">
                     {item.name}
                   </span>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
-                  <span className="font-bold text-[#171322]">
+                  <span className="font-bold text-[#242424]">
                     {item.count.toLocaleString('en-IN')}
                   </span>
-                  <span className="w-11 text-right font-medium text-[#6B7280]">
+                  <span className="w-11 text-right font-medium text-[#545454]">
                     {item.percentage}%
                   </span>
                 </div>

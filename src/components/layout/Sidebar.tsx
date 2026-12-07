@@ -93,7 +93,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
     <aside
       className="flex h-full w-[250px] shrink-0 flex-col justify-between text-white select-none"
       style={{
-        background: 'linear-gradient(180deg, #6A0DAD 0%, #4B087E 100%)',
+        background: 'linear-gradient(180deg, #3BA38B 0%, #057A70 100%)',
       }}
     >
       {/* Top Brand Logo */}
@@ -104,13 +104,13 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
           className="flex items-center gap-2.5 group"
         >
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/15 backdrop-blur-sm ring-1 ring-white/25 shadow-sm transition-transform group-hover:scale-105">
-            <HopkidIcon name="crown" active className="h-5 w-5 text-[#FDE047]" />
+            <HopkidIcon name="crown" active className="h-5 w-5 text-[#FABF14]" />
           </div>
           <div className="flex flex-col leading-tight">
             <span className="text-[20px] font-extrabold tracking-tight text-white">
-              Hop<span className="text-[#FDE047]">kid</span>
+              Hop<span className="text-[#FABF14]">kid</span>
             </span>
-            <span className="text-[10px] font-medium uppercase tracking-widest text-purple-200/80">
+            <span className="text-[10px] font-medium uppercase tracking-widest text-emerald-100/80">
               Kids Fashion Admin
             </span>
           </div>
@@ -169,8 +169,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
                         className={({ isActive }) =>
                           `block rounded-lg px-3 py-1.5 text-[12.5px] transition-all ${
                             isActive
-                              ? 'bg-white text-[#6A0DAD] font-semibold shadow-sm'
-                              : 'text-purple-100/85 hover:bg-white/10 hover:text-white'
+                              ? 'bg-white text-[#3BA38B] font-semibold shadow-sm'
+                              : 'text-emerald-50/85 hover:bg-white/10 hover:text-white'
                           }`
                         }
                       >
@@ -192,7 +192,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
               className={({ isActive }) =>
                 `flex items-center justify-between rounded-xl px-3.5 py-2.5 text-[13.5px] transition-all ${
                   isActive
-                    ? 'bg-white text-[#6A0DAD] font-semibold shadow-md'
+                    ? 'bg-white text-[#3BA38B] font-semibold shadow-md'
                     : 'text-white/90 font-medium hover:bg-white/10 hover:text-white'
                 }`
               }
@@ -204,7 +204,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
                       name={item.iconName}
                       active={isActive}
                       className={`h-[18px] w-[18px] shrink-0 ${
-                        isActive ? 'text-[#6A0DAD]' : 'text-white'
+                        isActive ? 'text-[#3BA38B]' : 'text-white'
                       }`}
                     />
                     <span>{item.label}</span>
@@ -213,8 +213,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
                     <span
                       className={`rounded-full px-2 py-0.5 text-[11px] font-bold leading-none ${
                         isActive
-                          ? 'bg-[#F0E5FC] text-[#6A0DAD]'
-                          : 'bg-[#F472B6] text-white'
+                          ? 'bg-[#D7EFE9] text-[#3BA38B]'
+                          : 'bg-[#A7144C] text-white'
                       }`}
                     >
                       {item.badge}
@@ -230,7 +230,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
       {/* Bottom Decorative Child & Crown Illustration */}
       <div className="px-4 pt-3 pb-4">
         <div className="relative overflow-hidden rounded-2xl bg-white/10 p-3.5 ring-1 ring-white/15 backdrop-blur-sm">
-          <span className="absolute top-2 right-3 h-2 w-2 rounded-full bg-[#FDE047]/80" />
+          <span className="absolute top-2 right-3 h-2 w-2 rounded-full bg-[#FABF14]/80" />
           <span className="absolute top-6 right-7 h-1.5 w-1.5 rounded-full bg-pink-300/80" />
           <div className="flex items-center gap-3">
             <svg
@@ -240,10 +240,10 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
               xmlns="http://www.w3.org/2000/svg"
               aria-hidden="true"
             >
-              <circle cx="32" cy="36" r="22" fill="#8B35D1" opacity="0.55" />
+              <circle cx="32" cy="36" r="22" fill="#3AA08B" opacity="0.55" />
               <path
                 d="M21 20L24 11L32 16L40 11L43 20H21Z"
-                fill="#FDE047"
+                fill="#FABF14"
                 stroke="#F59E0B"
                 strokeWidth="1.5"
                 strokeLinejoin="round"
@@ -251,28 +251,28 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
               <circle cx="32" cy="34" r="13" fill="#FDE6D8" />
               <path
                 d="M19 32C19 24.8 24.8 20 32 20C39.2 20 45 24.8 45 32C42 28 38 26 32 26C26 26 22 28 19 32Z"
-                fill="#4B087E"
+                fill="#057A70"
               />
-              <circle cx="27.5" cy="34" r="1.6" fill="#171322" />
-              <circle cx="36.5" cy="34" r="1.6" fill="#171322" />
+              <circle cx="27.5" cy="34" r="1.6" fill="#242424" />
+              <circle cx="36.5" cy="34" r="1.6" fill="#242424" />
               <circle cx="24.5" cy="37" r="2" fill="#FDA4AF" opacity="0.7" />
               <circle cx="39.5" cy="37" r="2" fill="#FDA4AF" opacity="0.7" />
               <path
                 d="M28 38.5C29.3 40.2 34.7 40.2 36 38.5"
-                stroke="#171322"
+                stroke="#242424"
                 strokeWidth="1.6"
                 strokeLinecap="round"
               />
               <path
                 d="M20 55C20 48.5 25.4 45 32 45C38.6 45 44 48.5 44 55"
-                fill="#F472B6"
+                fill="#A7144C"
               />
             </svg>
             <div className="min-w-0">
               <p className="text-xs font-bold text-white leading-snug">
                 Festive Season Live!
               </p>
-              <p className="mt-0.5 text-[11px] text-purple-100/80 leading-tight">
+              <p className="mt-0.5 text-[11px] text-emerald-50/80 leading-tight">
                 Kids Celebration Collection
               </p>
             </div>
@@ -293,7 +293,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
       {mobileOpen && (
         <div className="fixed inset-0 z-50 flex lg:hidden">
           <div
-            className="fixed inset-0 bg-[#171322]/45 backdrop-blur-[2px]"
+            className="fixed inset-0 bg-[#242424]/45 backdrop-blur-[2px]"
             onClick={onCloseMobile}
           />
           <div className="relative z-10 h-full shadow-2xl">{sidebarContent}</div>
